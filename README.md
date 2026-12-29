@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة olefile للغة APL
 
 ملفات OLE. كلمات عربية للغة APL تلف حزمة Python الحقيقية `olefile`.
